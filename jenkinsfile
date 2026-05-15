@@ -1,0 +1,13 @@
+pipeline{
+    agent any
+    stages{
+        stage('clone repository'){
+            steps{
+                echo 'automatically uses the credentials from the Jenkinsfile'
+                git credentialsId: 'github-token',
+                url: 'https://github.com/Chaitali1506/Test-jenkins.git'
+            }
+        }
+        
+    }
+}
